@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AgencyFinder</title>
+    <link rel="stylesheet" href="login.style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <form id="login-form">
+            <h1>Welcome Back</h1>
+            <p>Please log in to find your agency</p>
+            
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <button type="submit">Login</button>
+            
+            <div id="error-message"></div>
+        </form>
+    </div>
+
+    <script>
+        // Get the form and input elements
+        const loginForm = document.getElementById('login-form');
+        const usernameInput = document.getElementById('username');
+        const passwordInput = document.getElementById('password');
+        const errorMessage = document.getElementById('error-message');
+
+        // Listen for the form to be submitted
+        loginForm.addEventListener('submit', function(event) {
+            // Prevent the form from actually submitting and reloading the page
+            event.preventDefault();
+
+            // Get the values the user typed in
+            const username = usernameInput.value;
+            const password = passwordInput.value;
+
+            // --- This is the "fake" login check ---
+            // In a real application, this would be sent to a server.
+            if (username === 'student' && password === 'pass123') {
+                // If login is successful, redirect to the main page
+                alert('Login successful! Redirecting...');
+                window.location.href = 'main.html';
+            } else {
+                // If login fails, show an error message
+                errorMessage.textContent = 'Invalid username or password. Please try again.';
+            }
+        });
+    </script>
+
+</body>
+</html>

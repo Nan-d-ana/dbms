@@ -1,0 +1,120 @@
+
+
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Study Abroad Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AgencyFinder</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#" id="about-link">About</a>
+            <a href="#" id="contact-link">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-container">
+            <h2>Your Gateway to Global Education</h2>
+            <form onsubmit="return false;">
+                <input type="text" placeholder="Search by agency name...">
+                
+                <select name="country" id="country-filter">
+                    <option value="all">Country</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                    <option value="canada">Canada</option>
+                    <option value="australia">Australia</option>
+                </select>
+                
+                <select name="courses" id="course-filter">
+                    <option value="all">Courses</option>
+                    <option value="engineering">Engineering</option>
+                    <option value="business">Business</option>
+                    <option value="medicine">Medicine</option>
+                    <option value="arts">Arts</option>
+                </select>
+                
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="agencies-list">
+            <h3>Featured Agencies</h3>
+
+            <div class="agency-card" data-country="usa" data-courses="engineering business">
+                <img src="https://via.placeholder.com/100" alt="Agency Logo">
+                <div class="agency-info">
+                    <h4>GlobalEd Connect</h4>
+                    <p class="accreditation">✅ ICEF Accredited</p>
+                    <p>Specializes in: USA, Canada</p>
+                    <p>Courses: Engineering, Business</p>
+                    <p class="rating">Rating: 4.8/5 (120 reviews)</p>
+                    <a href="#" class="details-button">View Details</a>
+                </div>
+            </div>
+
+            <div class="agency-card" data-country="uk" data-courses="medicine arts">
+                <img src="https://via.placeholder.com/100" alt="Agency Logo">
+                <div class="agency-info">
+                    <h4>StudyOverseas Experts</h4>
+                    <p class="accreditation">✅ AIRC Certified</p>
+                    <p>Specializes in: UK, Australia</p>
+                    <p>Courses: Medicine, Arts</p>
+                    <p class="rating">Rating: 4.5/5 (95 reviews)</p>
+                    <a href="#" class="details-button">View Details</a>
+                </div>
+            </div>
+
+            <div class="agency-card" data-country="canada" data-courses="business arts">
+                <img src="https://via.placeholder.com/100" alt="Agency Logo">
+                <div class="agency-info">
+                    <h4>Future Horizons</h4>
+                    <p class="accreditation">❌ Not Verified</p>
+                    <p>Specializes in: Canada</p>
+                    <p>Courses: Business, Arts</p>
+                    <p class="rating">Rating: 3.2/5 (30 reviews)</p>
+                    <a href="#" class="details-button">View Details</a>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AgencyFinder. All rights reserved.</p>
+    </footer>
+
+    <div id="contact-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h2>Contact Information</h2>
+        <p><strong>Agency Name:</strong> AgencyFinder Central</p>
+        <p><strong>Phone Number:</strong> +91 98765 43210</p>
+        <p><strong>Email ID:</strong> contact@agencyfinder.com</p>
+        <p><strong>Location:</strong> 123 Education Lane, New Delhi, India</p>
+      </div>
+    </div>
+
+    <div id="about-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h2>About AgencyFinder</h2>
+        <p>
+            Welcome to AgencyFinder, your trusted partner in navigating the journey of studying abroad. Our mission is to connect students with verified, reliable, and accredited recruitment agencies from around the world.
+        </p>
+        <p>
+            We believe that every student deserves a transparent and safe pathway to international education. Our platform provides the tools to search, compare, and review agencies, ensuring you make an informed decision for your future.
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
